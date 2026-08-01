@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dotMD — Support</title>
+<meta name="description" content="Help and support for dotMD, a Markdown editor for iPhone, iPad and Mac.">
+<style>
+  :root{
+    --bg:#0b0b0d; --panel:#16171a; --line:#26272c;
+    --ink:#f2f2f4; --dim:#9a9ea6; --accent:#4a90e2;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:0 20px 90px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  a{color:var(--accent)}
+  a:hover{text-decoration:none}
+
+  header{padding:76px 0 44px;border-bottom:1px solid var(--line);margin-bottom:44px}
+  .mark{
+    display:inline-flex;align-items:center;gap:12px;
+    font-size:30px;font-weight:700;letter-spacing:-.02em;
+  }
+  .dot{width:13px;height:13px;border-radius:50%;background:var(--accent);flex:none}
+  header p{color:var(--dim);margin:14px 0 0;font-size:19px}
+
+  h2{font-size:23px;letter-spacing:-.01em;margin:52px 0 16px}
+  h3{font-size:17.5px;margin:30px 0 8px}
+  p,li{color:#dcdde1}
+  .lead{color:var(--dim)}
+
+  .card{
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius);padding:22px 24px;margin:22px 0;
+  }
+  .card h3:first-child{margin-top:0}
+  .card p:last-child{margin-bottom:0}
+
+  details{
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:var(--radius);margin:10px 0;overflow:hidden;
+  }
+  summary{
+    padding:16px 20px;cursor:pointer;font-weight:600;
+    list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--dim);font-weight:400;font-size:21px;line-height:1}
+  details[open] summary::after{content:"−"}
+  summary:hover{background:#1c1d21}
+  .body{padding:0 20px 18px;color:#c9cad0}
+  .body p:first-child{margin-top:0}
+  .body p:last-child{margin-bottom:0}
+
+  code{
+    background:#1f2025;border:1px solid var(--line);border-radius:5px;
+    padding:1px 6px;font-size:.9em;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  .contact{
+    background:linear-gradient(150deg,#1b2b41,#16171a);
+    border-color:#2c4a70;
+  }
+  footer{
+    margin-top:70px;padding-top:26px;border-top:1px solid var(--line);
+    color:var(--dim);font-size:14.5px;display:flex;flex-wrap:wrap;gap:8px 22px;
+  }
+  @media (max-width:600px){
+    body{padding:0 18px 70px}
+    header{padding:52px 0 34px}
+    .mark{font-size:26px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark"><span class="dot"></span>dotMD</div>
+    <p>Support &amp; help — a Markdown editor for iPhone, iPad and Mac.</p>
+  </header>
+
+  <p class="lead">
+    dotMD shows your formatting as you type. Your notes are ordinary
+    <code>.md</code> files you can open anywhere. If something isn't working or
+    you have a question, start here.
+  </p>
+
+  <h2>Common questions</h2>
+
+  <details open>
+    <summary>Where are my notes stored?</summary>
+    <div class="body">
+      <p>In one of three places, whichever you chose in <strong>Settings ›
+      Sync</strong>: a folder you picked (inside iCloud Drive, Dropbox, an
+      Obsidian vault, anywhere), the app's own storage synced by iCloud, or on
+      the device only.</p>
+      <p>They're plain Markdown files either way — nothing is locked in a
+      database you can't reach.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I sync between my iPhone, iPad and Mac?</summary>
+    <div class="body">
+      <p>Go to <strong>Settings › Sync › Choose Synced Folder</strong> and point
+      dotMD at a folder inside iCloud Drive or Dropbox. Do the same on each
+      device, choosing the same folder. That service handles the syncing; dotMD
+      just reads and writes the files.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>My library looks empty after an update.</summary>
+    <div class="body">
+      <p>Your notes have not been deleted. If you're using a synced folder and
+      dotMD can't reach it — a drive that isn't connected, a folder still
+      downloading, or a permission that lapsed — the app shows <strong>"Synced
+      folder unavailable"</strong> rather than your notes.</p>
+      <p>Reconnect the drive, or go to <strong>Settings › Sync</strong> and pick
+      the folder again. Your files are untouched where they've always been.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>I deleted a note by mistake.</summary>
+    <div class="body">
+      <p>Open <strong>Trash</strong> in the sidebar. Deleted notes stay there for
+      30 days and restore to the folder they came from.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I open Markdown files I already have?</summary>
+    <div class="body">
+      <p>Yes. Use <strong>Open File</strong> or <strong>Open Folder</strong>.
+      When you open a file from outside the library, dotMD asks whether to keep a
+      copy inside the app or edit it where it sits — either way you can edit it,
+      and it'll remember your preference if you want it to.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I paste formatted text from ChatGPT or Claude?</summary>
+    <div class="body">
+      <p>Just paste. Rich text is converted to clean Markdown automatically —
+      headings, lists, bold, code blocks and links all survive.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Does dotMD work offline? Do I need an account?</summary>
+    <div class="body">
+      <p>It works fully offline and there is no account. dotMD makes no network
+      requests of its own — the one exception is Reading View, which loads the
+      MathJax library to display mathematical notation.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I lock the app?</summary>
+    <div class="body">
+      <p>Yes — under <strong>Settings › Privacy &amp; Security</strong>, turn on
+      <strong>Require Face ID</strong> (or Touch ID, or your device passcode) to
+      open dotMD. The same section can hide note content whenever the app isn't
+      in front, so it doesn't show in the app switcher.</p>
+    </div>
+  </details>
+
+  <h2>Reporting a bug</h2>
+
+  <div class="card">
+    <p>Bug reports are read by a human — me. The more of this you can include,
+    the faster it gets fixed:</p>
+    <ul>
+      <li>What happened, and what you expected instead</li>
+      <li>The steps that lead to it</li>
+      <li>Your device and iOS/macOS version, and the dotMD version from
+          <strong>Settings › About</strong></li>
+    </ul>
+    <p><strong>Please don't paste the contents of a private note.</strong> A
+    description of the problem is enough.</p>
+  </div>
+
+  <h2>Get in touch</h2>
+
+  <div class="card contact">
+    <p style="margin-top:0">Questions, bugs and feature requests:</p>
+    <p style="font-size:19px;margin:0">
+      <a href="mailto:support.luistorres.apps@gmail.com">support.luistorres.apps@gmail.com</a>
+    </p>
+  </div>
+
+  <p class="lead">I read everything. Replies usually take a few days — dotMD is
+  made by one person.</p>
+
+  <footer>
+    <span>© 2026 Luis Torres</span>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+</div>
+</body>
+</html>

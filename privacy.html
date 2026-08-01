@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dotMD — Privacy Policy</title>
+<meta name="description" content="dotMD collects no data. No account, no analytics, no tracking.">
+<style>
+  :root{
+    --bg:#0b0b0d; --panel:#16171a; --line:#26272c;
+    --ink:#f2f2f4; --dim:#9a9ea6; --accent:#4a90e2;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:0 20px 90px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+  a{color:var(--accent)}
+  a:hover{text-decoration:none}
+
+  header{padding:76px 0 40px;border-bottom:1px solid var(--line);margin-bottom:14px}
+  .mark{
+    display:inline-flex;align-items:center;gap:12px;
+    font-size:30px;font-weight:700;letter-spacing:-.02em;
+    color:var(--ink);text-decoration:none;
+  }
+  .dot{width:13px;height:13px;border-radius:50%;background:var(--accent);flex:none}
+  header h1{font-size:22px;font-weight:600;margin:18px 0 6px}
+  .updated{color:var(--dim);font-size:15px;margin:0}
+
+  h2{font-size:21px;letter-spacing:-.01em;margin:46px 0 12px}
+  p,li{color:#dcdde1}
+  li{margin:7px 0}
+  ol,ul{padding-left:22px}
+
+  .banner{
+    background:linear-gradient(150deg,#1b2b41,#16171a);
+    border:1px solid #2c4a70;border-radius:14px;
+    padding:22px 24px;margin:30px 0 6px;
+  }
+  .banner p:first-child{margin-top:0}
+  .banner p:last-child{margin-bottom:0}
+  .banner strong{color:#fff}
+
+  code{
+    background:#1f2025;border:1px solid var(--line);border-radius:5px;
+    padding:1px 6px;font-size:.9em;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  .none{
+    font-size:21px;font-weight:600;color:#fff;
+    background:var(--panel);border:1px solid var(--line);
+    border-radius:14px;padding:18px 24px;margin:14px 0;
+  }
+  footer{
+    margin-top:70px;padding-top:26px;border-top:1px solid var(--line);
+    color:var(--dim);font-size:14.5px;display:flex;flex-wrap:wrap;gap:8px 22px;
+  }
+  @media (max-width:600px){
+    body{padding:0 18px 70px}
+    header{padding:52px 0 32px}
+    .mark{font-size:26px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="mark" href="index.html"><span class="dot"></span>dotMD</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 1 August 2026</p>
+  </header>
+
+  <div class="banner">
+    <p><strong>The short version.</strong> dotMD does not collect anything. There
+    is no account, no sign-up, no analytics, no advertising, no tracking and no
+    third-party SDKs. Your notes are plain Markdown files that stay on your
+    device unless you choose to sync or share them.</p>
+    <p>We cannot read your notes. There is no server to read them from.</p>
+  </div>
+
+  <h2>What dotMD stores, and where</h2>
+
+  <p><strong>Your notes</strong> are <code>.md</code> files written to one of
+  three places, whichever you choose in Settings → Sync:</p>
+
+  <ol>
+    <li>A folder you pick — for example inside iCloud Drive, Dropbox or an
+      Obsidian vault. That service then syncs the folder under its own privacy
+      policy.</li>
+    <li>The app's private iCloud container, if enabled — synced by Apple to your
+      devices under your Apple ID.</li>
+    <li>On your device only.</li>
+  </ol>
+
+  <p><strong>Your preferences</strong> (theme, font, accent colour, app lock
+  choice and similar) are stored in the app's own settings storage on the
+  device.</p>
+
+  <p><strong>Nothing else is stored.</strong> No usage data, no crash reporting,
+  no identifiers.</p>
+
+  <h2>Data we collect</h2>
+
+  <div class="none">None.</div>
+
+  <p>For App Store purposes: dotMD collects <strong>no data types</strong>,
+  performs <strong>no tracking</strong>, and links nothing to your identity.</p>
+
+  <h2>Network activity</h2>
+
+  <p>dotMD makes no network requests of its own. The single exception is that the
+  <strong>Reading View</strong> loads the MathJax library from
+  <code>cdn.jsdelivr.net</code> in order to display mathematical notation. That
+  request contains no note content and no personal information — it fetches a
+  public JavaScript file. Rendered pages are served with a Content Security
+  Policy that blocks them from sending data anywhere.</p>
+
+  <p>If you tap a link inside a note, it opens in your browser as normal, and
+  that site's own policies apply.</p>
+
+  <h2>Security</h2>
+
+  <ul>
+    <li>On <strong>iPhone and iPad</strong>, notes are <strong>encrypted at
+      rest</strong> by iOS data protection whenever your device is locked with a
+      passcode.</li>
+    <li>On <strong>Mac</strong>, files are protected by <strong>FileVault</strong>
+      if you have it switched on — that's a macOS setting you control, not
+      something dotMD can enable. If FileVault is off, your notes are stored
+      unencrypted, exactly like any other document on your Mac.</li>
+    <li>Optional <strong>App Lock</strong> (Face ID, Touch ID or device passcode)
+      can be required to open the app. Biometric data is handled entirely by
+      Apple; dotMD never sees it.</li>
+    <li>Note content can be <strong>hidden when the app isn't in front</strong>,
+      so it doesn't appear in the iOS app switcher or when the app is hidden on a
+      Mac.</li>
+    <li>Rendered and exported HTML escapes note content and blocks unsafe URL
+      schemes, so a malicious file you open cannot run code or exfiltrate your
+      note.</li>
+  </ul>
+
+  <h2>Permissions dotMD asks for</h2>
+
+  <ul>
+    <li><strong>Face ID / Touch ID</strong> — only if you enable App Lock, only to
+      unlock the app.</li>
+    <li><strong>Photos</strong> — only when you insert an image into a note, and
+      only the image you choose.</li>
+    <li><strong>Files / folder access</strong> — only the file or folder you
+      explicitly pick, so dotMD can read and write your notes there.</li>
+  </ul>
+
+  <p>Each is requested at the moment you use the feature, and each can be
+  declined.</p>
+
+  <h2>Your data, your control</h2>
+
+  <p>Your notes are ordinary Markdown files. You can open them in any other
+  editor, move them, back them up, or delete them outside dotMD entirely.
+  Deleting the app removes its local notes; notes kept in a synced folder remain
+  with that service.</p>
+
+  <p>There is no account to close and no data for us to delete, because we never
+  receive any.</p>
+
+  <h2>Children</h2>
+
+  <p>dotMD is a plain text editor. It collects no data from anyone, including
+  children.</p>
+
+  <h2>Changes</h2>
+
+  <p>If this policy changes, the date at the top will change with it.</p>
+
+  <h2>Contact</h2>
+
+  <p>Questions about privacy in dotMD:
+    <a href="mailto:support.luistorres.apps@gmail.com">support.luistorres.apps@gmail.com</a></p>
+
+  <footer>
+    <span>© 2026 Luis Torres</span>
+    <a href="index.html">Support</a>
+  </footer>
+
+</div>
+</body>
+</html>
