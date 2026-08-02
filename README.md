@@ -15,29 +15,39 @@ buy one and the listing updates immediately.
 
 ---
 
-## Contact address
+## Contact method
 
-Both pages publish `support.luistorres.apps@gmail.com` — a dedicated mailbox,
-meant to be public. Apple requires the support page to carry **up-to-date contact
-information**; a page with nowhere to write is a plausible rejection under
-Guideline 1.5.
+Both pages publish **`support@luistorres.app`** — an iCloud+ custom-domain
+mailbox on a domain we own. The support page also offers GitHub Issues as a
+public alternative.
 
-**Never swap in a personal address.** These pages are public, indexed by search
-engines and scraped by address harvesters, and it can't be recalled afterwards.
+Apple requires the support page to carry **working contact information**. A dead
+address is a plausible rejection under Guideline 1.5, and worse than none,
+because the sender believes they've been heard.
 
-The same address also appears in `../dotMD/PRIVACY.md` and
+**It took three attempts to get here**, and the reasoning is worth keeping:
+
+1. A personal Gmail — would have been indexed and scraped off a public page.
+2. A dedicated Gmail — **disabled by Google hours after creation**, with no
+   support line to appeal to.
+3. `support@` on our own domain — nobody else can switch it off.
+
+The same address is in `../dotMD/PRIVACY.md` and
 `../dotMD/dotMD/Views/BugReport.swift`. All four move together:
 
 ```bash
-grep -rn "support.luistorres.apps" . ../dotMD/PRIVACY.md \
+grep -rn "support@luistorres.app" . ../dotMD/PRIVACY.md \
         ../dotMD/dotMD/Views/BugReport.swift
 ```
 
-**Still to do once:** send a test message to the address and confirm it arrives.
-Mail to a Gmail account that was never created is discarded silently — no bounce
-to the sender, no notification to you, and from the outside that's
-indistinguishable from nobody having written in. Full note in
-`../dotMD/SUPPORT-EMAIL-SETUP.md`.
+**Never a personal address.** These pages are public, indexed and scraped, and
+it can't be recalled.
+
+> **Keep the domain's auto-renew on.** The address is compiled into the app, so
+> a lapsed domain doesn't just break mail — it can be re-registered by someone
+> who would then receive users' bug reports.
+
+Background in `../dotMD/SUPPORT-EMAIL-SETUP.md`.
 
 ---
 
