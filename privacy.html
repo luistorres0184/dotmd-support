@@ -113,12 +113,12 @@
 
   <h2>Network activity</h2>
 
-  <p>dotMD makes no network requests of its own. The single exception is that the
-  <strong>Reading View</strong> loads the MathJax library from
-  <code>cdn.jsdelivr.net</code> in order to display mathematical notation. That
-  request contains no note content and no personal information — it fetches a
-  public JavaScript file. Rendered pages are served with a Content Security
-  Policy that blocks them from sending data anywhere.</p>
+  <p>dotMD makes no network requests of its own. Mathematical notation in the
+  <strong>Reading View</strong> is drawn by a copy of MathJax built into the app,
+  so it works offline. The one exception is an option you control: if you turn on
+  <strong>Load Web Images</strong> (off by default), the Reading View fetches
+  pictures that a note links to on the web, from the sites that host them. On the
+  Mac, the app has no permission to use the network at all.</p>
 
   <p>If you tap a link inside a note, it opens in your browser as normal, and
   that site's own policies apply.</p>
